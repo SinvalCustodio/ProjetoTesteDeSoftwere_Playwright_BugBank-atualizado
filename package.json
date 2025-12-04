@@ -1,0 +1,22 @@
+{
+  "name": "projeto-qa-fullstack",
+  "version": "1.0.0",
+  "description": "Projeto final de automação de testes com Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:api": "npx playwright test tests/api",
+    "test:e2e": "npx playwright test tests/e2e",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
